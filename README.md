@@ -10,7 +10,7 @@ Gosto de pipelines que rodam sozinhos, dados que dá para confiar e dashboards q
 
 ## 🧰 Com o que eu trabalho
 
-| | |
+| Área | Tecnologias |
 |---|---|
 | **Linguagens** | SQL, PL/SQL, T-SQL, Python |
 | **Bancos de dados** | PostgreSQL, Oracle, SQL Server, MySQL |
