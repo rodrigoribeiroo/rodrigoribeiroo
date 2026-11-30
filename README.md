@@ -35,6 +35,17 @@ O que ele mostra na prática:
 - **Decisão de engenharia documentada:** um teste de variação extrema que avisa sem derrubar a carga, diferenciando erro de dado de evento real de mercado.
 - **Reprodutível:** versões fixadas, credenciais fora do código e healthchecks.
 
+## 🚧 Em andamento
+
+### [lakehouse-bancario](https://github.com/rodrigoribeiroo/lakehouse-bancario)
+
+Migração de um ambiente bancário fictício de **Informatica PowerCenter + Oracle Exadata** para **Databricks + Apache Spark**, em arquitetura medalhão, com foco em **reduzir o custo total (TCO)**. Junta o mundo que eu conheço bem com o lakehouse moderno.
+
+- **Dados reais de mercado** (Banco Central, BrasilAPI, IBGE) e **dados pessoais sintéticos** calibrados por eles, respeitando a LGPD.
+- **Ingestão incremental** com watermarks e **Auto Loader** para a camada Bronze em Delta Lake.
+- **Deploy como código** com Databricks Asset Bundles, rodando no Databricks Free Edition.
+- Próximos passos: SCD Tipo 2 com `MERGE`, marts de risco e fraude, mascaramento LGPD no Unity Catalog e comparativo de TCO.
+
 ## 🛣️ Trajetória
 
 - **2019 a 2026 · Inetum:** soluções de BI, modelagem de dados, processos de ETL para o Data Warehouse, dashboards e automações em Python.
